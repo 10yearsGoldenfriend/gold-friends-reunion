@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gold Friends - After 10 Years</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fffaf0;color:#29221a}
+header{text-align:center;padding:55px 15px;background:linear-gradient(135deg,#171717,#55401c,#171717);color:#f5d477}
+header h1{font-size:32px;margin:10px}
+header h2{font-size:20px}
+header p{color:white}
+section{max-width:750px;margin:25px auto;padding:22px}
+.card{background:white;padding:22px;border-radius:16px;box-shadow:0 3px 15px #0001}
+h2{text-align:center;color:#a77b18}
+input,select{width:100%;padding:13px;margin:8px 0 16px;border:1px solid #ddd;border-radius:8px;font-size:16px}
+label{font-weight:bold}
+button{background:#bd922d;color:white;padding:14px;border:0;border-radius:8px;width:100%;font-size:17px}
+#preview{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+#preview img{width:100%;border-radius:10px}
+.poem{background:#211c17;color:#ffe4a0;text-align:center;line-height:2;padding:25px;border-radius:15px}
+footer{text-align:center;background:#171717;color:#e9c66b;padding:25px}
+small{color:#777}
+</style>
+</head>
+<body>
+
+<header>
+<div style="font-size:45px">🥳❤️🥳</div>
+<h1>GOLD FRIENDS</h1>
+<h2 style="color:#ffe3a0">AFTER 10 YEARS</h2>
+<p>2017 – 2027 | 12th STANDARD BATCH</p>
+<p>பத்து ஆண்டுகளுக்குப் பிறகு மீண்டும் ஒரு சந்திப்பு!</p>
+</header>
+
+<section>
+<div class="card">
+<h2>❤️ FRIEND REGISTRATION ❤️</h2>
+<p style="text-align:center">நமது பள்ளி நண்பர்கள் அனைவரையும் அன்புடன் வரவேற்கிறோம்!</p>
+
+<form id="registration">
+<label>Title</label>
+<select required>
+<option value="">Select Title</option>
+<option>Mr.</option>
+<option>Mrs.</option>
+<option>Ms.</option>
+<option>Dr.</option>
+<option>Engineer</option>
+<option>Teacher</option>
+<option>Professor</option>
+<option>Health Inspector</option>
+<option>Inspector</option>
+<option>Advocate</option>
+<option>Nurse</option>
+<option>Police Officer</option>
+<option>Other</option>
+</select>
+
+<label>Profession / Job</label>
+<select>
+<option>Select Profession</option>
+<option>Doctor</option>
+<option>Engineer</option>
+<option>Teacher</option>
+<option>Professor</option>
+<option>Health Inspector</option>
+<option>Government Employee</option>
+<option>Private Employee</option>
+<option>Business</option>
+<option>Student</option>
+<option>Other</option>
+</select>
+
+<label>Full Name *</label>
+<input type="text" placeholder="Enter your full name" required>
+
+<label>Email Address *</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Phone Number (Optional)</label>
+<input type="tel" placeholder="Enter mobile number">
+
+<label>Your Photo (Optional)</label>
+<input type="file" id="photo" accept="image/*">
+<small>புகைப்படம் பதிவேற்றுவது விருப்பம் மட்டுமே.</small>
+
+<div id="preview"></div>
+<br>
+<button type="submit">❤️ Register Now</button>
+</form>
+<p style="text-align:center;color:#777;font-size:12px">
+Registration storage will be activated after database connection.
+</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>📸 OUR FRIENDS GALLERY</h2>
+<p style="text-align:center">நம் நண்பர்களின் அழகான நினைவுகள்!</p>
+<div id="gallery" style="text-align:center">
+Photo Gallery Coming Soon ❤️
+</div>
+</div>
+</section>
+
+<section>
+<div class="poem">
+<h2 style="color:#f5d477">பத்து ஆண்டுகள்... ஒரு அழகான பயணம்!</h2>
+<p>
+2017-ல் பள்ளிப் பருவம் முடிந்தது,<br>
+2027-ல் நினைவுகள் மீண்டும் தொடங்குகிறது!<br><br>
+அன்று ஒரே வகுப்பறையில் அமர்ந்தோம்,<br>
+இன்று ஒவ்வொருவரும் ஒவ்வொரு திசையில் பயணிக்கிறோம்!<br><br>
+காலங்கள் மாறினாலும் நட்பு மாறவில்லை,<br>
+தூரங்கள் அதிகமானாலும் பாசம் குறையவில்லை!<br><br>
+படித்த பள்ளியும் பகிர்ந்த நினைவுகளும்,<br>
+என்றென்றும் நம் இதயத்தில் வாழும்!<br><br>
+<b>பத்து ஆண்டுகள் கடந்தாலும்...<br>
+நாம் என்றும் அதே நண்பர்கள்தான்! ❤️</b>
+</p>
+<h3>🥳 GOLD FRIENDS FOREVER 🥳</h3>
+</div>
+</section>
+
+<footer>
+<h3>GOLD FRIENDS – AFTER 10 YEARS</h3>
+<p>2017 – 2027 | Our Friendship Never Ends ❤️</p>
+</footer>
+
+<script>
+document.getElementById('photo').addEventListener('change',function(){
+const preview=document.getElementById('preview');
+preview.innerHTML='';
+Array.from(this.files).forEach(file=>{
+const img=document.createElement('img');
+img.src=URL.createObjectURL(file);
+preview.appendChild(img);
+});
+});
+
+document.getElementById('registration').addEventListener('submit',function(e){
+e.preventDefault();
+alert('Thank you! Database connection is the next step. Your registration has not yet been submitted.');
+});
+</script>
+
+</body>
+</html>
